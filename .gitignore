@@ -1,0 +1,29 @@
+# Compilation Java
+/bin/
+/out/
+/build/
+/target/
+*.class
+/*.jar
+/sources.txt
+
+# Données et documents créés pendant la démonstration
+/data/
+/facture_*.html
+/facture_*.pdf
+*.log
+*.pcap
+*.pcapng
+
+# Configuration et clés de développement locales
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+.DS_Store
+Thumbs.db
